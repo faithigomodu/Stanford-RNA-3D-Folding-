@@ -12,7 +12,7 @@
 		- RNAPro
 		- DRFold2
 		- ProteniX
-	-   to categorized sequences by their length and and allocate prediction slots  for them in the models. To prevent models encountering out-of-memory errors.
+	-   to categorized sequences by their length and and allocate prediction slots  for them in the models to prevent models encountering out-of-memory errors.
 	- Step 2: Run the TBM model and improve structures
 		- normalize alignments and keep top 30 normalized templates.
 		- take the top-scoring template as is.
