@@ -4,7 +4,7 @@
 
 ## Objective: given the sequence of RNA predict its 3D coordinates.
 ### Features: Sequence identity, evolutionary co-variation, and homologous 3D templates are used by  AI model to predict 3D coordinates.
-### Limitations: Structure does not inform function. The 3D model of RNA still needs to be annotated to determine its function.
+### Limitations: computationally predicted RNA structures does not inform function. The 3D model of RNA still needs to be annotated to determine its function.
 ### Assumptions:
 
 
