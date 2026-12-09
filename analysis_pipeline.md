@@ -1,6 +1,6 @@
 # The Stanford RNA 3D Folding Part 2 Competition
 
-[Stanford RNA 3D Folding Kaggle Competition ](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2/data)
+[Stanford RNA 3D Folding Kaggle Competition ](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2/overview)
 
 ## Objective: given the sequence of RNA predict its 3D coordinates.
 ### Features: Sequence identity, evolutionary co-variation, and homologous 3D templates are used by  AI model to predict 3D coordinates.
