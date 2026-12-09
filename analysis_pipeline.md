@@ -4,7 +4,12 @@
 
 ## Objective: given the sequence of RNA predict its 3D coordinates.
 ### Features: Sequence identity, evolutionary co-variation, and homologous 3D templates are used by  AI model to predict 3D coordinates.
-###  Assumptions: Structure does not inform function. The 3D model of RNA still needs to be annotated to determine its function.
+### Limitations: Structure does not inform function. The 3D model of RNA still needs to be annotated to determine its function.
+### Assumptions:
+
+
+### Dataset [Competition Dataset](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2/data)
+
 ## Analysis Pipeline
 	- Step 1: Use the following models
 		- TBM
@@ -23,3 +28,6 @@
 	- Step 4: Run RNAPro for Sequences Under 1000 nt
 	- Step 5: Run Boltz2 for Short and Mid-Range Sequences
 	- Step 6: Run ProteniX with a sliding-window chunking for sequences greater than 512 nucleotides.
+
+### References
+#### https://www.kaggle.com/code/qamarmath/beginner-to-advanced-rna-3d-structure-predicti
