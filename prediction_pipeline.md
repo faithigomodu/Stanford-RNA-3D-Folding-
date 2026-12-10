@@ -3,13 +3,8 @@
 [Stanford RNA 3D Folding Kaggle Competition ](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2/overview)
 
 ## Objective: given the sequence of RNA predict its 3D coordinates.
-### Features: Sequence identity, evolutionary co-variation, and homologous 3D templates are used by  AI model to predict 3D coordinates.
-### Limitations: computationally predicted RNA structures does not inform function. The 3D model of RNA still needs to be annotated to determine its function.
-### Assumptions:
-
 
 ### Dataset [Competition Dataset](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2/data)
-
 ## Analysis Pipeline
 	- Step 1: Use the following models
 		- TBM
